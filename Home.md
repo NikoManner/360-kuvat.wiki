@@ -13,4 +13,4 @@ Kuvat viedään haluttuun hakemistoon seuraavilla asetuksilla:
                                         (Hahmotuskuva puuttuu tästä välistä)
 
 
-_Valitse tyypiksi 360 Foto (1) ja valitse kansio,johon kuvat tallennetaan (2). Tyyppinä pitäisi olla oletuksena Merged Photo (3). Kuvan voi muuntaa välittömästi (Export) tai lisätä sen jonoon (Queue), jolloin muunnoksen voi tehdä myöhemmin (4)._
+_Valitse tyypiksi 360 Foto (1) ja valitse kansio,johon kuvat tallennetaan (2). Tyyppinä pitäisi olla oletuksena Merged Photo (3). Kuvan voi muuntaa välittömästi ( Start Export) tai lisätä sen jonoon (Add to Queue), jolloin muunnoksen voi tehdä myöhemmin (4)._
